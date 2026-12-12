@@ -23,7 +23,7 @@ I designed and built the game, with friends helping on playtesting and some of t
 ## More work
 
 **[Snapshot playback](https://github.com/gutovec18/snapshot-playback)** · TypeScript<br>
-A small open-source piece of Dead Sector's netcode that keeps remote players moving smoothly on a bad connection. It comes with a demo you can run locally.
+A small open-source piece of Dead Sector's netcode that keeps remote players moving smoothly on a bad connection. [Try the demo](https://gutovec18.github.io/snapshot-playback/) in your browser.
 
 **[Mystery Case](https://www.mysterycase.cz)** · React, TypeScript, SCSS<br>
 Website and online booking for an escape room in Ústí nad Labem. I built the whole frontend and now look after the full site, which I reworked around speed and a clear path to booking.
