@@ -22,6 +22,9 @@ I designed and built the game, with friends helping on playtesting and some of t
 
 ## More work
 
+**[Snapshot playback](https://github.com/gutovec18/snapshot-playback)** · TypeScript<br>
+A small open-source piece of Dead Sector's netcode that keeps remote players moving smoothly on a bad connection. It comes with a demo you can run locally.
+
 **[Mystery Case](https://www.mysterycase.cz)** · React, TypeScript, SCSS<br>
 Website and online booking for an escape room in Ústí nad Labem. I built the whole frontend and now look after the full site, which I reworked around speed and a clear path to booking.
 
@@ -52,4 +55,4 @@ From the Boot.dev backend path, which I'm working through now:
 
 <a href="https://www.boot.dev/certificates/69fa8db1-7c13-4af6-9625-4eed7526709d"><img src="https://api.boot.dev/v1/static/certificate/69fa8db1-7c13-4af6-9625-4eed7526709d" alt="Boot.dev Introduction to Python Course certificate" width="320"></a>
 
-<sub>The code for Dead Sector and my client work is private. I'm happy to walk through it in an interview.</sub>
+<sub>The rest of Dead Sector's code and my client work is private. I'm happy to walk through it in an interview.</sub>
