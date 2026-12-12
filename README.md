@@ -4,7 +4,7 @@ I'm 21, based in the Czech Republic, and I've wanted to be a programmer since I 
 
 Today I direct [AdScaled](https://www.adscaled.media/en/), a digital agency, while finishing high school. I work on development, creative direction, sales and PR. I was mainly a frontend developer until I built Dead Sector, a live multiplayer game that taught me the backend the hard way: netcode, server authority and plenty of late nights fixing bugs. I'm now filling in the theory with the full backend path on [Boot.dev](https://www.boot.dev).
 
-**I'm open to part-time work and internships**, remote or in Prague. I can start right away, my hours are flexible, and I work in Czech and English. I want to learn from senior developers, work on bigger systems and be part of a professional engineering team. Write to me at [pavel.kubik007@gmail.com](mailto:pavel.kubik007@gmail.com).
+**I'm open to part-time work and internships**, remote or in Prague. I can start right away, my hours are flexible, and I work in Czech and English. I want to learn from senior developers, work on bigger systems and be part of a professional engineering team. Write to me at [pavel.kubik007@gmail.com](mailto:pavel.kubik007@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/pavel-alexander-kub%C3%ADk-636a30297/).
 
 ## Dead Sector
 
