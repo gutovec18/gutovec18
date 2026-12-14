@@ -53,7 +53,8 @@ I use AI tools daily, mainly Claude Code. I plan the architecture, read through 
 
 From the Boot.dev backend path, which I'm working through now:
 
-<a href="https://www.boot.dev/certificates/69fa8db1-7c13-4af6-9625-4eed7526709d"><img src="https://api.boot.dev/v1/static/certificate/69fa8db1-7c13-4af6-9625-4eed7526709d" alt="Boot.dev Introduction to Python Course certificate" width="320"></a>
-<a href="https://www.boot.dev/certificates/aabec88c-9c97-4aaa-9257-997136795af0"><img src="https://api.boot.dev/v1/static/certificate/aabec88c-9c97-4aaa-9257-997136795af0" alt="Boot.dev Learn Linux certificate" width="320"></a>
+<a href="https://www.boot.dev/certificates/69fa8db1-7c13-4af6-9625-4eed7526709d"><img src="https://api.boot.dev/v1/static/certificate/69fa8db1-7c13-4af6-9625-4eed7526709d" alt="Boot.dev Introduction to Python Course certificate" width="260"></a>
+<a href="https://www.boot.dev/certificates/aabec88c-9c97-4aaa-9257-997136795af0"><img src="https://api.boot.dev/v1/static/certificate/aabec88c-9c97-4aaa-9257-997136795af0" alt="Boot.dev Learn Linux certificate" width="260"></a>
+<a href="https://www.boot.dev/certificates/e340907b-dd9d-4501-b76a-b7c929abf3be"><img src="https://api.boot.dev/v1/static/certificate/e340907b-dd9d-4501-b76a-b7c929abf3be" alt="Boot.dev Learn Git certificate" width="260"></a>
 
 <sub>The rest of Dead Sector's code and my client work is private. I'm happy to walk through it in an interview.</sub>
